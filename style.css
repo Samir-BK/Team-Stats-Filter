@@ -21,8 +21,7 @@ body {
 
 .title,
 .options-label,
-.team-stats,
-footer {
+.team-stats {
   color: var(--white);
 }
 
