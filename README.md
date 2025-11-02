@@ -15,7 +15,8 @@ Captain Identification: Displays which player holds the captain role
 Responsive Cards: Clean card-based layout for each player
 
 🚀 Demo
-Live Demo
+[Live Demo](https://samir-bk.github.io/Team-Stats-Filter/)
+
 📸 Screenshot
 ![alt text](image-1.png)
 🛠️ Technologies Used
